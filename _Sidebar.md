@@ -1,4 +1,4 @@
-## [**:paperclip: Contenido**]
+## **:paperclip: Contenido**
 
 ### :books:[Conceptos básicos](https://github.com/RichardDanielOliva/spring-data-learning-wiki-es/wiki/Conceptos-b%C3%A1sicos)
 
