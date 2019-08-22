@@ -5,13 +5,14 @@ En un modelo de BD relacional, un ORM mapea la información contenida en una tab
 
 #### ORM con el estándar de Java
 Los pasos a seguir, de acuerdo al Standard de Java son los siguientes
-	1 – Establece la conexión, transacción.
-	2 – Realizar la sentencia SQL.
-	3 – Iterar sobre cada instancia.
-	4 – Extraer los campos necesarios de acuerdo a su tipo
-	5- Mapear los atributos del objeto Java.
-	6 – Cerrar la conexión.
-		6ª – Para sentencias insert/update se debe commit o rollback la transacción.
+
+	1. Establecer la conexión, transacción.
+	2. Realizar la sentencia SQL.
+	3. Iterar sobre cada instancia.
+	4. Extraer los campos necesarios de acuerdo a su tipo
+	5. Mapear los atributos del objeto Java.
+	6. Cerrar la conexión.
+		6.a Para sentencias insert/update se debe commit o rollback la transacción.
 
 Esta secuencia de pasos es repetitiva, por lo cual, surgen librerías como Spring que permiten simplificar este proceso.
 
@@ -23,7 +24,7 @@ Ante el surgimiento de diversas soluciones como Hibernate, TopLink o IBASTIS, se
 
 Java Persistence API representa el estándar oficial del patrón de mapeo objeto-relacional para Java SE y Java EE.
 
-Para mayor información se puede visitar la visitar la [documentación oficial](https://www.oracle.com/technetwork/java/javaee/documentation/index.html o [Wikipedia](https://es.wikipedia.org/wiki/Java_Persistence_API)
+Para mayor información se puede visitar la visitar la [documentación oficial](https://www.oracle.com/technetwork/java/javaee/documentation/index.html) o [Wikipedia](https://es.wikipedia.org/wiki/Java_Persistence_API)
 
 ## Java Data Objects (JDO)
 ## Plain Old Java Object (POJO)
