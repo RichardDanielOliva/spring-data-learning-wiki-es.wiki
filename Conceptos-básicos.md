@@ -1,4 +1,4 @@
-## Object-Relational mapping
+## Object-Relational mapping (ORM)
 #### El problema: Modelo fisico vs modelo logico.
 La información de una aplicacion suele estar contenida en una base de datos (BD) cuyo esquema, por ejemplo, en BD relacionales la información se organiza en tablas, difiere del formato utilizado dentro del lenguaje de programación, En java, clases POJO. Para solucionar este problema surgen los ORM. 
 En un modelo de BD relacional, un ORM mapea la información contenida en una tabla a una clase Java. Cada columna representara un atributo dentro de la clase y cada fila una instancia de la clase.
@@ -26,5 +26,5 @@ Java Persistence API representa el estándar oficial del patrón de mapeo objeto
 Para mayor información se puede visitar la visitar la [documentación oficial](https://www.oracle.com/technetwork/java/javaee/documentation/index.html o [Wikipedia](https://es.wikipedia.org/wiki/Java_Persistence_API)
 
 ## Java Data Objects (JDO)
-## Plain Old Java Object
+## Plain Old Java Object (POJO)
 https://es.wikipedia.org/wiki/Plain_Old_Java_Object
