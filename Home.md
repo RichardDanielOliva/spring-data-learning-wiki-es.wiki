@@ -4,7 +4,7 @@ La documentación oficial del proyecto puede ser  encontrada [aquí]( https://sp
 
 ## Contenido
 
-* [Conceptos básicos(https://github.com/Tensho97/Aprende-a-Aprender/wiki/Beans-Spring)
+* [Conceptos básicos](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Beans-Spring)
 * [Entities](https://github.com/Tensho97/Aprende-a-Aprender/wiki/DispatcherServlet)
 * [Spring data repositories interfaces](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Inyeccion-dependencias)
   * [Read Only Repositories Patterns](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Configuracion-cache)
