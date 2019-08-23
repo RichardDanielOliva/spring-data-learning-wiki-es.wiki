@@ -26,6 +26,7 @@ Java Persistence API representa el estándar oficial del patrón de mapeo objeto
 
 Para mayor información se puede visitar la visitar la [documentación oficial](https://www.oracle.com/technetwork/java/javaee/documentation/index.html) o [Wikipedia](https://es.wikipedia.org/wiki/Java_Persistence_API)
 
-## Java Data Objects (JDO)
+## Java Data Objects (JDO) vs JavaBeam
 ## Plain Old Java Object (POJO)
 https://es.wikipedia.org/wiki/Plain_Old_Java_Object
+https://es.stackoverflow.com/questions/11418/cu%C3%A1l-es-la-diferencia-entre-un-pojo-y-un-bean-en-java
