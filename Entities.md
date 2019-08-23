@@ -1,3 +1,3 @@
-En JPA, las clases Entity nos permite manipular la base de datos a través de objetos, las cuales son clases POJO’s (Plain Old Java Objects). Estas clases tienen como objetivo almacenar la informacion que es mapeadas desde una tabla de la base de datos.
+En JPA, las clases Entity nos permite manipular la base de datos a través de objetos, los cuales representan clases POJO’s (Plain Old Java Objects). Estas clases tienen como objetivo almacenar la informacion que es mapeadas desde una tabla de la base de datos.
 
 En la actualidad, el mapeo ORM se lleva a acabo generalmente mediante Anotaciones. Dichas anotaciones brindan los metadatos necesarios para poder por relacionar las clases contra el esquema de una base de datos. En una BD relacional se relacionan las tablas y las propiedades contra las columnas. 
