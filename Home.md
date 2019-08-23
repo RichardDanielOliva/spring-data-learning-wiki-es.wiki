@@ -5,7 +5,7 @@ La documentación oficial del proyecto puede ser  encontrada [aquí]( https://sp
 ## Contenido
 
 * [Conceptos básicos](https://github.com/RichardDanielOliva/spring-data-learning-wiki-es/wiki/Conceptos-b%C3%A1sicos)
-* [Entities](https://github.com/Tensho97/Aprende-a-Aprender/wiki/DispatcherServlet)
+* [Entities](https://github.com/RichardDanielOliva/spring-data-learning-wiki-es/wiki/Entities)
 * [Spring data repositories interfaces](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Inyeccion-dependencias)
   * [Read Only Repositories Patterns](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Configuracion-cache)
 * [Query Methods](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Inversion-control)
