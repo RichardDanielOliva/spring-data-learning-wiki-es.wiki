@@ -14,9 +14,7 @@ Los pasos a seguir, de acuerdo al Standard de Java son los siguientes
 	6. Cerrar la conexión.
 		6.a Para sentencias insert/update se debe commit o rollback la transacción.
 
-Esta secuencia de pasos es repetitiva, por lo cual, surgen librerías como Spring que permiten simplificar este proceso.
-
-#### Implementaciones
+Esta secuencia de pasos es repetitiva, por lo cual, surgen herramientas que permiten simplificar este proceso.
 
 ## Java Persistence API (JPA)
 
@@ -26,7 +24,17 @@ Java Persistence API representa el estándar oficial del patrón de mapeo objeto
 
 Para mayor información se puede visitar la visitar la [documentación oficial](https://www.oracle.com/technetwork/java/javaee/documentation/index.html) o [Wikipedia](https://es.wikipedia.org/wiki/Java_Persistence_API)
 
-## Java Data Objects (JDO) vs JavaBeam
-## Plain Old Java Object (POJO)
+#### Implementaciones
+* [Hibernate](https://es.wikipedia.org/wiki/Hibernate)
+* [ObjectDB](https://es.wikipedia.org/wiki/ObjectDB)
+* [TopLink](https://web.archive.org/web/20050910162737/http://www.oracle.com/technology/products/ias/toplink/index.html)
+* [CocoBase](http://www.thoughtinc.com/)
+* [EclipseLink](https://www.eclipse.org/eclipselink/)
+* [OpenJPA](http://openjpa.apache.org/)
+* Kodo
+* [DataNucleus](http://www.datanucleus.org/), antes conocido como JPOX
+* [Amber](http://www.caucho.com/resin-3.1/doc/amber.xtp)
+
+## Plain Old Java Object (POJO) vs JavaBeam
 https://es.wikipedia.org/wiki/Plain_Old_Java_Object
 https://es.stackoverflow.com/questions/11418/cu%C3%A1l-es-la-diferencia-entre-un-pojo-y-un-bean-en-java
