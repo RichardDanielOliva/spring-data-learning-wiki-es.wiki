@@ -31,7 +31,7 @@ public class Book {
 
       // setter and getter
    }
-
+```
 ```java
 @Entity
 @Table(name="authors")
@@ -51,6 +51,7 @@ public class Author {
 	@Transient
 	private String fullNameAuthor;
 }
+```
 
 Cada clase debe ser anotada con @Entity. @Table especifica el nombre de la tabla que sera mapeada. Cada clase debera tener un unico identificador cuyo atributo tendra @Id. La anotacion @Generatedvalue le indica a JPA como debera ser obtenido el id al persistir. @Column permite relacionar cada atributo con el nombre de la columa de una tabla.
 
