@@ -19,6 +19,7 @@ void deleteAll();
 }
 
 ```
+Spring Data Repositories
 
-To declare a repository for your entity, declare a Java interface that extends from CrudRepository and provide the appropriate bounded type parameters.
+https://www.baeldung.com/spring-data-repositories
 
