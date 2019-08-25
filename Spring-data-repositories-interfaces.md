@@ -19,7 +19,7 @@ void deleteAll();
 }
 
 ```
-Spring Data Repositories
+## Spring Data Repositories
 
 https://www.baeldung.com/spring-data-repositories
 
