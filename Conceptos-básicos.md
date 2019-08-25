@@ -18,9 +18,9 @@ Esta secuencia de pasos es repetitiva, por lo cual, surgen herramientas que perm
 
 ## Java Persistence API (JPA)
 
-Ante el surgimiento de diversas soluciones como Hibernate, TopLink o IBASTIS, se hace necesario el establecimiento de un standard que sirva como punto de referencia y reúna las aquellas característica sobresaliente de cada modelo.
+Ante el surgimiento de diversas soluciones ORM como Hibernate, TopLink o IBASTIS, se hace necesario el establecimiento de un standard que sirva como punto de referencia y reúna las aquellas característica sobresaliente de cada solucion.
 
-Java Persistence API representa el estándar oficial del patrón de mapeo objeto-relacional para Java SE y Java EE.
+Java Persistence API representa el estándar oficial del patrón ORM para Java SE y Java EE.
 
 Para mayor información se puede visitar la visitar la [documentación oficial](https://www.oracle.com/technetwork/java/javaee/documentation/index.html) o [Wikipedia](https://es.wikipedia.org/wiki/Java_Persistence_API)
 
