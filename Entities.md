@@ -40,16 +40,15 @@ public class Author {
 	@Id
 	@GeneratedValue(strategy = GenerationType.SEQUENCE)
 	private int id;
-	@Column(name="titulo",length=250,nullable=false)
-	private String name;
-	private String lastname;
-	private Date birthdate;
 	private String shortBiography;
-	
-	@ManyToMany(mappedBy = "authors", fetch = FetchType.EAGER)
-	private Set<Book> books;
+        @Embedded
+        private Person attendee;
 	@Transient
 	private String fullNameAuthor;
+	@ManyToMany(mappedBy = "authors", fetch = FetchType.EAGER)
+	private Set<Book> books;
+
+  // setter and getter
 }
 ```
 
