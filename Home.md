@@ -13,7 +13,9 @@ La documentación oficial del proyecto puede ser  encontrada [aquí]( https://sp
   * [Query Methods](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Inversion-control)
   * [Read Only Repositories Patterns](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Configuracion-cache)
   * Page and Sort
+  * QueryDSL Spring Data Extension
 * Spring Data Rest
+* Audit
 ***
 ***
 
