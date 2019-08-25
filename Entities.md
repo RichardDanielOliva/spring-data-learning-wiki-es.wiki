@@ -13,7 +13,9 @@ public class Book {
 	@GeneratedValue(strategy=GenerationType.SEQUENCE)
 	private int id;
 	private String title;
+        @Column(name="publication_date", length=250, nullable=false)
 	private Date publicationDate;
+        @Column(name="isbn_13",length=250,nullable=false)
 	private long isbn;
 
 	@ManyToOne (cascade = CascadeType.PERSIST)
@@ -54,8 +56,10 @@ public class Author {
 }
 ```
 
-Cada clase debe ser anotada con @Entity. @Table especifica el nombre de la tabla que sera mapeada. Cada clase debera tener un unico identificador cuyo atributo tendra @Id. La anotacion @Generatedvalue le indica a JPA como debera ser obtenido el id al persistir. @Column permite relacionar cada atributo con el nombre de la columa de una tabla.
+Cada clase debe ser anotada con @Entity. @Table especifica el nombre de la tabla que sera mapeada. Cada clase debera tener un unico identificador cuyo atributo tendra @Id. La anotacion @Generatedvalue le indica a JPA como debera ser obtenido el id al persistir.
 
-Para manipular las relaciones entre tabla primero debemos pensar en el tipo de relacion que tendremos. El aspecto @join permite declarar una relacion logica entre las clases Autor y Libro. @ManyToMany representa la cardinalidad, donde cada autor tendra un libro. Mediante el parametro de fetch indicamos cuando sera cagada 
+La anotacion @Column permite relacionar cada atributo con el nombre de la columa de una tabla. Se puede omitir esta anotacion si el atributo mapea con un campo de una tabla y tienen el mismo nombre.
+
+Para manipular las relaciones entre tabla primero debemos pensar en el tipo de relacion que tendremos. El aspecto @join permite declarar una relacion logica entre las clases Autor y Libro. @ManyToMany representa la cardinalidad, donde cada autor tendra un libro. Mediante el parametro de fetch indicamos cuando sera cagada la informacion en cada instancia de la clase y mediante cascade como manejar los cambios realizados.
 
 
