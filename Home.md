@@ -5,6 +5,7 @@ La documentación oficial del proyecto puede ser  encontrada [aquí]( https://sp
 ## Contenido
 
 * [Conceptos básicos](https://github.com/RichardDanielOliva/spring-data-learning-wiki-es/wiki/Conceptos-b%C3%A1sicos)
+* [JPA sin Spring Data](https://github.com/RichardDanielOliva/spring-data-learning-wiki-es/wiki/JPA-sin-Spring-Data)
 * [Entities](https://github.com/RichardDanielOliva/spring-data-learning-wiki-es/wiki/Entities)
   * [Lazy Initialization Exception]()
   * [Relaciones ]()
