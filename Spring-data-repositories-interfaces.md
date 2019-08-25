@@ -2,4 +2,5 @@ Mediante las interfaces que nos proporiciona Spring Data Repository se reduce si
 
 La interfaz central en Spring Data repository es Repository. Esta interfaz actua como  Ella recibe como parametros la entidad que va servir para mapear la base de datos y el wrapper que define el tipo de la clava primaria, id. Su func
 
-The central interface in Spring Data repository abstraction is Repository (probably not that much of a surprise). It takes the the domain class to manage as well as the id type of the domain class as type arguments. This interface acts primarily as a marker interface to capture the types to work with and to help you to discover interfaces that extend this one. 
+Spring Data starts with a repository interface with two bounded type parameters. The first parameter is the entity type and ID is the type of the unique id of the entity. The repository interface is just a marker without any methods. CrudRepository extends from Repositoryand declares methods to create, update, read, and delete entities, and inherit the bounded type parameters. Both Repository and CrudRepository are packaged in com.springframework.data.repository. To declare a repository for your entity, declare a Java interface that extends from CrudRepository and provide the appropriate bounded type parameters.
+
