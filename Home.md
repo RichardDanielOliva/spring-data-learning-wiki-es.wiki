@@ -12,8 +12,8 @@ La documentación oficial del proyecto puede ser  encontrada [aquí]( https://sp
 * [Spring data repositories interfaces](https://github.com/RichardDanielOliva/spring-data-learning-wiki-es/wiki/Spring-data-repositories-interfaces)
   * [Query Methods](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Inversion-control)
   * [Read Only Repositories Patterns](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Configuracion-cache)
-* [Page and Sort](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Servlet)
-* [Spring Data Rest](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Spring-Cache-Abstraction)
+  * Page and Sort
+* Spring Data Rest
 ***
 ***
 
