@@ -63,3 +63,5 @@ La anotacion @Column permite relacionar cada atributo con el nombre de la columa
 Para manipular las relaciones entre tabla primero debemos pensar en el tipo de relacion que tendremos. El aspecto @join permite declarar una relacion logica entre las clases Autor y Libro. @ManyToMany representa la cardinalidad, donde cada autor tendra un libro. Mediante el parametro de fetch indicamos cuando sera cagada la informacion en cada instancia de la clase y mediante cascade como manejar los cambios realizados.
 
 
+
+
