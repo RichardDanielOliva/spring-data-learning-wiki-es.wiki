@@ -10,7 +10,7 @@ La documentación oficial del proyecto puede ser  encontrada [aquí]( https://sp
   * [Lazy Initialization Exception](https://github.com/RichardDanielOliva/spring-data-learning-wiki-es/wiki/Lazy-Initialization-Exception)
   * Relaciones 
 * [Spring data repositories interfaces](https://github.com/RichardDanielOliva/spring-data-learning-wiki-es/wiki/Spring-data-repositories-interfaces)
-  * [Query Methods](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Inversion-control)
+  * [Query Methods](https://github.com/RichardDanielOliva/spring-data-learning-wiki-es/wiki/Query-Methods)
   * [Read Only Repositories Patterns](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Configuracion-cache)
   * Page and Sort
   * QueryDSL Spring Data Extension
