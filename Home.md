@@ -11,7 +11,7 @@ La documentación oficial del proyecto puede ser  encontrada [aquí]( https://sp
   * Relaciones 
 * [Spring data repositories interfaces](https://github.com/RichardDanielOliva/spring-data-learning-wiki-es/wiki/Spring-data-repositories-interfaces)
   * [Query Methods](https://github.com/RichardDanielOliva/spring-data-learning-wiki-es/wiki/Query-Methods)
-  * [Read Only Repositories Patterns](https://github.com/Tensho97/Aprende-a-Aprender/wiki/Configuracion-cache)
+  * [Read Only Repositories Patterns](https://github.com/RichardDanielOliva/spring-data-learning-wiki-es/wiki/Read-Only-Repositories-Patterns)
   * Page and Sort
   * QueryDSL Spring Data Extension
 * Spring Data Rest
